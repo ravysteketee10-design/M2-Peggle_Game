@@ -8,7 +8,7 @@ public class Shoot : MonoBehaviour
     private bool _lineActive = false;
     [SerializeField] private GameObject prefab;
     [SerializeField] private float forceBuild = 20f;
-    [SerializeField] private float maximumHoldTime = 5f;
+    [SerializeField] private float maximumHoldTime = 4f;
     private float _pressTimer = 0f;
     private float _launchForce = 0f;
 

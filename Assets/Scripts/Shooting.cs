@@ -18,7 +18,7 @@ public class Shooting : MonoBehaviour
     {
         if (collision.gameObject.CompareTag("Ball"))
         {
-            Destroy(collision.gameObject);
+            Destroy(gameObject);
         }
     }
 }

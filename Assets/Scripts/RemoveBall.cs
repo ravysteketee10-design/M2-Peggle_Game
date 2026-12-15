@@ -1,3 +1,4 @@
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class RemoveBall : MonoBehaviour
@@ -11,6 +12,9 @@ public class RemoveBall : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        
+        if(transform.position.y < -50)
+        {
+            Destroy(gameObject);
+        }  
     }
 }
